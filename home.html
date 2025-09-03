@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>首页</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page-container">
+        <!-- 个人简介卡片 -->
+        <div class="card text-center">
+            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=150&h=150&fit=crop&crop=face" 
+                 alt="个人头像" class="avatar mx-auto mb-4">
+            <h1 class="text-2xl font-bold text-gray-800 mb-2">田雅文</h1>
+            <p class="text-lg text-gray-600 mb-4">产品经理 - 电商</p>
+            <p class="text-sm text-gray-500 mb-4">专注于电商产品设计与用户体验优化，拥有丰富的产品管理经验</p>
+            
+            <!-- 技能标签 -->
+            <div class="flex flex-wrap justify-center">
+                <span class="skill-tag">产品设计</span>
+                <span class="skill-tag">电商运营</span>
+                <span class="skill-tag">数据分析</span>
+                <span class="skill-tag">用户研究</span>
+                <span class="skill-tag">项目管理</span>
+            </div>
+        </div>
+
+        <!-- 快速统计 -->
+        <div class="grid grid-cols-3 gap-4 mb-6">
+            <div class="card text-center">
+                <div class="text-2xl font-bold text-blue-600 mb-1">30+</div>
+                <div class="text-xs text-gray-500">产品项目</div>
+            </div>
+            <div class="card text-center">
+                <div class="text-2xl font-bold text-green-600 mb-1">6年</div>
+                <div class="text-xs text-gray-500">产品经验</div>
+            </div>
+            <div class="card text-center">
+                <div class="text-2xl font-bold text-purple-600 mb-1">95%</div>
+                <div class="text-xs text-gray-500">项目成功率</div>
+            </div>
+        </div>
+
+        <!-- 最新动态 -->
+        <div class="card">
+            <h3 class="text-lg font-semibold text-gray-800 mb-4 flex items-center">
+                <i class="fas fa-bell text-blue-500 mr-2"></i>
+                最新动态
+            </h3>
+            <div class="space-y-3">
+                <div class="flex items-start space-x-3">
+                    <div class="w-2 h-2 bg-green-500 rounded-full mt-2"></div>
+                    <div>
+                        <p class="text-sm text-gray-700">完成电商平台产品优化项目</p>
+                        <p class="text-xs text-gray-400">3天前</p>
+                    </div>
+                </div>
+                <div class="flex items-start space-x-3">
+                    <div class="w-2 h-2 bg-blue-500 rounded-full mt-2"></div>
+                    <div>
+                        <p class="text-sm text-gray-700">获得PMP项目管理认证</p>
+                        <p class="text-xs text-gray-400">1周前</p>
+                    </div>
+                </div>
+                <div class="flex items-start space-x-3">
+                    <div class="w-2 h-2 bg-purple-500 rounded-full mt-2"></div>
+                    <div>
+                        <p class="text-sm text-gray-700">发布新产品功能模块</p>
+                        <p class="text-xs text-gray-400">2周前</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 快速操作 -->
+        <div class="card">
+            <h3 class="text-lg font-semibold text-gray-800 mb-4 flex items-center">
+                <i class="fas fa-bolt text-yellow-500 mr-2"></i>
+                快速操作
+            </h3>
+            <div class="grid grid-cols-2 gap-3">
+                <button class="contact-btn" onclick="parent.showPage('portfolio')">
+                    <i class="fas fa-eye"></i>
+                    查看作品
+                </button>
+                <button class="contact-btn" onclick="parent.showPage('resume')">
+                    <i class="fas fa-download"></i>
+                    下载简历
+                </button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

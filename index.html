@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人求职资料展示</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Iconfont (Alibaba) - public demo project; replace with your own if needed -->
+    <link rel="stylesheet" href="https://at.alicdn.com/t/font_8d5l8fzk5b87iudi.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<style>
+    /* Alibaba PuHuiTi 2.0 font: try to load from CDN; falls back gracefully */
+    @font-face {
+        font-family: 'Alibaba PuHuiTi';
+        font-style: normal;
+        font-weight: 400;
+        src: url('https://cdn.jsdelivr.net/gh/ix64/SharedFonts/Alibaba-PuHuiTi/Alibaba-PuHuiTi-Regular.woff2') format('woff2');
+        font-display: swap;
+    }
+    @font-face {
+        font-family: 'Alibaba PuHuiTi';
+        font-style: normal;
+        font-weight: 600;
+        src: url('https://cdn.jsdelivr.net/gh/ix64/SharedFonts/Alibaba-PuHuiTi/Alibaba-PuHuiTi-Medium.woff2') format('woff2');
+        font-display: swap;
+    }
+    body { font-family: 'Alibaba PuHuiTi', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; }
+    .iconfont { font-size: 1.2rem; }
+</style>
+ 
+<body class="bg-gray-50">
+    <!-- 全屏平铺展示 -->
+    <div class="fullscreen-grid">
+        <!-- 页面标题栏 -->
+        <div class="page-header">
+            <h1 class="page-title">田雅文 - 个人求职资料展示</h1>
+            <p class="page-subtitle">产品经理 - 电商 | 6年产品经验</p>
+        </div>
+        
+        <!-- 全屏页面网格 -->
+        <div class="pages-grid">
+            <!-- 首页 -->
+            <div class="page-item active" id="home-page">
+                <div class="page-header-bar">
+                    <div class="page-nav">
+                        <i class="iconfont icon-home"></i>
+                        <span>首页</span>
+                    </div>
+                    <div class="page-actions">
+                        <button class="action-btn" onclick="toggleFullscreen('home')">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="page-content-frame">
+                    <div class="iphone16-frame">
+                        <div class="iphone16-screen">
+                            <div class="dynamic-island-mini"></div>
+                            <iframe src="home.html" frameborder="0"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 关于我 -->
+            <div class="page-item" id="about-page">
+                <div class="page-header-bar">
+                    <div class="page-nav">
+                        <i class="iconfont icon-user"></i>
+                        <span>关于我</span>
+                    </div>
+                    <div class="page-actions">
+                        <button class="action-btn" onclick="toggleFullscreen('about')">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="page-content-frame">
+                    <div class="iphone16-frame">
+                        <div class="iphone16-screen">
+                            <div class="dynamic-island-mini"></div>
+                            <iframe src="about.html" frameborder="0"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 作品集 -->
+            <div class="page-item" id="portfolio-page">
+                <div class="page-header-bar">
+                    <div class="page-nav">
+                        <i class="iconfont icon-briefcase"></i>
+                        <span>作品集</span>
+                    </div>
+                    <div class="page-actions">
+                        <button class="action-btn" onclick="toggleFullscreen('portfolio')">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="page-content-frame">
+                    <div class="iphone16-frame">
+                        <div class="iphone16-screen">
+                            <div class="dynamic-island-mini"></div>
+                            <iframe src="portfolio.html" frameborder="0"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 简历 -->
+            <div class="page-item" id="resume-page">
+                <div class="page-header-bar">
+                    <div class="page-nav">
+                        <i class="iconfont icon-file"></i>
+                        <span>简历</span>
+                    </div>
+                    <div class="page-actions">
+                        <button class="action-btn" onclick="toggleFullscreen('resume')">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="page-content-frame">
+                    <div class="iphone16-frame">
+                        <div class="iphone16-screen">
+                            <div class="dynamic-island-mini"></div>
+                            <iframe src="resume.html" frameborder="0"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 联系我 -->
+            <div class="page-item" id="contact-page">
+                <div class="page-header-bar">
+                    <div class="page-nav">
+                        <i class="iconfont icon-email"></i>
+                        <span>联系我</span>
+                    </div>
+                    <div class="page-actions">
+                        <button class="action-btn" onclick="toggleFullscreen('contact')">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="page-content-frame">
+                    <div class="iphone16-frame">
+                        <div class="iphone16-screen">
+                            <div class="dynamic-island-mini"></div>
+                            <iframe src="contact.html" frameborder="0"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 底部导航 -->
+        <div class="bottom-navigation">
+            <button class="nav-btn active" onclick="showPage('home')">
+                <i class="iconfont icon-home"></i>
+                <span>首页</span>
+            </button>
+            <button class="nav-btn" onclick="showPage('about')">
+                <i class="iconfont icon-user"></i>
+                <span>关于</span>
+            </button>
+            <button class="nav-btn" onclick="showPage('portfolio')">
+                <i class="iconfont icon-briefcase"></i>
+                <span>作品</span>
+            </button>
+            <button class="nav-btn" onclick="showPage('resume')">
+                <i class="iconfont icon-file"></i>
+                <span>简历</span>
+            </button>
+            <button class="nav-btn" onclick="showPage('contact')">
+                <i class="iconfont icon-email"></i>
+                <span>联系</span>
+            </button>
+        </div>
+    </div>
+
+    <script>
+        function showPage(page) {
+            // 隐藏所有页面
+            document.querySelectorAll('.page-item').forEach(item => {
+                item.classList.remove('active');
+            });
+            
+            // 显示选中的页面
+            document.getElementById(page + '-page').classList.add('active');
+            
+            // 更新底部导航状态
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            event.currentTarget.classList.add('active');
+        }
+        
+        function toggleFullscreen(page) {
+            const pageElement = document.getElementById(page + '-page');
+            if (!document.fullscreenElement) {
+                pageElement.requestFullscreen().catch(err => {
+                    console.log('无法进入全屏模式:', err);
+                });
+            } else {
+                document.exitFullscreen();
+            }
+        }
+        
+        // 键盘快捷键支持
+        document.addEventListener('keydown', function(e) {
+            if (e.altKey) {
+                switch(e.key) {
+                    case '1':
+                        showPage('home');
+                        break;
+                    case '2':
+                        showPage('about');
+                        break;
+                    case '3':
+                        showPage('portfolio');
+                        break;
+                    case '4':
+                        showPage('resume');
+                        break;
+                    case '5':
+                        showPage('contact');
+                        break;
+                }
+            }
+        });
+    </script>
+</body>
+</html>
